@@ -28,7 +28,7 @@ class PSIDR(BaseEstimator, TransformerMixin):
     k : int, default=10
         Number of clusters for KBC algorithm.
         
-    tau : float, default=0.4
+    tau : float, default=0.25
         Tau parameter for KBC (When using other clustering methods, please replace the parameters accordingly.).
         
     psi : int, default=64
@@ -65,7 +65,7 @@ class PSIDR(BaseEstimator, TransformerMixin):
     """
     
     def __init__(self, n_components: int = 2, k: int = 10,
-                 tau: float = 0.4, psi: int = 64,
+                 tau: float = 0.25, psi: int = 64,
                  random_state: Optional[Union[int, np.random.RandomState]] = None,
                  device: str = 'None'):
         # Initialize parameters without validation or computation
